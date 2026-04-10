@@ -21,3 +21,6 @@
 
 ***
 
+**After inserting the records, the changes were saved using COMMIT, and the data was verified by selecting all records from the EMP table.**
+
+<img width="830" height="222" alt="image" src="https://github.com/user-attachments/assets/f39ce806-9974-40d4-93eb-2377f22c5a76" />
