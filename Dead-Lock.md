@@ -39,3 +39,14 @@
 <img width="819" height="456" alt="image" src="https://github.com/user-attachments/assets/6993bd79-6e91-4a79-a1dc-891982bb7f2d" />
 
 ***
+**After granting CREATE SESSION and CREATE VIEW privileges to user SAGAR, the login was successful, but selecting data from VANITA.EMP failed with ORA-01031 due to insufficient privileges.**
+
+<img width="827" height="225" alt="image" src="https://github.com/user-attachments/assets/2910ba91-b44f-4d31-8ff9-fe4c4436a251" />
+
+***
+
+**Logged in to the database as SYSDBA with full access.**
+
+<img width="828" height="46" alt="image" src="https://github.com/user-attachments/assets/7c9ea467-44a8-4644-be4f-b41aaf16bf03" />
+
+***
