@@ -24,3 +24,8 @@
 **After inserting the records, the changes were saved using COMMIT, and the data was verified by selecting all records from the EMP table.**
 
 <img width="830" height="222" alt="image" src="https://github.com/user-attachments/assets/f39ce806-9974-40d4-93eb-2377f22c5a76" />
+
+***
+**After logging in as SYSDBA, INSERT and UPDATE permissions on VANITA.EMP were successfully granted to user SAGAR.**
+
+<img width="823" height="128" alt="image" src="https://github.com/user-attachments/assets/d01abf4b-8ff2-49e0-abad-b5be9d761387" />
