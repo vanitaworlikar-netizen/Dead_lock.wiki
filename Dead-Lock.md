@@ -5,6 +5,11 @@
 <img width="805" height="154" alt="image" src="https://github.com/user-attachments/assets/83059230-80c6-40a1-80ad-f849645e7f5c" />
 
 ***
-After attempting to connect with user VANITA and encountering the ORA-01045 error due to missing CREATE SESSION privilege, we logged in as SYSDBA and granted the required privilege to enable successful user login.
+**After attempting to connect with user VANITA and encountering the ORA-01045 error due to missing CREATE SESSION privilege, we logged in as SYSDBA and granted the required privilege to enable successful user login.**
 
 <img width="888" height="162" alt="image" src="https://github.com/user-attachments/assets/a5576b8a-a4f1-4f7a-a573-71477ec9f190" />
+
+***
+**After granting CREATE SESSION, CREATE TABLE, and CREATE VIEW privileges to user VANITA, the user was able to successfully connect to the Oracle database.**
+
+<img width="806" height="129" alt="image" src="https://github.com/user-attachments/assets/fc372556-0bc4-4728-a50a-e5985b54e420" />
