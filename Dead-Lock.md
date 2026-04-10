@@ -50,3 +50,8 @@
 <img width="828" height="46" alt="image" src="https://github.com/user-attachments/assets/7c9ea467-44a8-4644-be4f-b41aaf16bf03" />
 
 ***
+**After granting INSERT, UPDATE, and SELECT privileges on VANITA.EMP to SAGAR, the user was able to successfully connect and access the table.**
+
+<img width="863" height="234" alt="image" src="https://github.com/user-attachments/assets/693d67bf-8a68-4f43-887a-afaf23c00fc4" />
+
+***
