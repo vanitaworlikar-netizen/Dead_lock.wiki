@@ -55,3 +55,9 @@
 <img width="863" height="234" alt="image" src="https://github.com/user-attachments/assets/693d67bf-8a68-4f43-887a-afaf23c00fc4" />
 
 ***
+**In this SQL operation, the employee salaries were updated using the UPDATE command, and the changes were permanently saved in the table using the COMMIT statement**
+
+<img width="836" height="425" alt="image" src="https://github.com/user-attachments/assets/64505d88-bc8a-415b-bee6-e87aaaff2f50" />
+
+<img width="845" height="352" alt="image" src="https://github.com/user-attachments/assets/44110536-46a9-4af4-a719-ad8828c3bc5f" />
+
