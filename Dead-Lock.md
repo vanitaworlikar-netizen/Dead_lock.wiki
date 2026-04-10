@@ -71,3 +71,6 @@
 <img width="821" height="399" alt="image" src="https://github.com/user-attachments/assets/efeddcb0-1857-4f31-a6e7-a92a3d1d1f37" />
 
 ***
+**In this session, the salary of employee ID 102 was updated successfully and committed, but an attempt to access the ‘vanita’ table failed with ORA-00942 (table or view does not exist), and then data was correctly retrieved from the emp table.**
+
+<img width="840" height="454" alt="image" src="https://github.com/user-attachments/assets/85159257-78a2-4927-9aa5-9967d146800b" />
