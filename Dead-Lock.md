@@ -13,3 +13,11 @@
 **After granting CREATE SESSION, CREATE TABLE, and CREATE VIEW privileges to user VANITA, the user was able to successfully connect to the Oracle database.**
 
 <img width="806" height="129" alt="image" src="https://github.com/user-attachments/assets/fc372556-0bc4-4728-a50a-e5985b54e420" />
+
+***
+**After logging in successfully, the EMP table was created and some sample data was added to use for further practice.**
+
+<img width="817" height="371" alt="image" src="https://github.com/user-attachments/assets/4fc847b1-922d-4ede-b182-3728b9e30dee" />
+
+***
+
