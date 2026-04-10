@@ -61,4 +61,13 @@
 
 <img width="826" height="352" alt="image" src="https://github.com/user-attachments/assets/ba3c2301-86ac-4843-a384-ac8a6397923d" />
 
+***
+**After completing the above steps, we go back to the first terminal window to continue the next operations.**
 
+***
+
+**During the execution of update operations on the emp table, a deadlock error (ORA-00060) occurred, which was resolved by committing the previous transaction and re-executing the update successfully**
+
+<img width="821" height="399" alt="image" src="https://github.com/user-attachments/assets/efeddcb0-1857-4f31-a6e7-a92a3d1d1f37" />
+
+***
