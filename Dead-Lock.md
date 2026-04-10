@@ -29,3 +29,8 @@
 **After logging in as SYSDBA, INSERT and UPDATE permissions on VANITA.EMP were successfully granted to user SAGAR.**
 
 <img width="823" height="128" alt="image" src="https://github.com/user-attachments/assets/d01abf4b-8ff2-49e0-abad-b5be9d761387" />
+
+***
+**After this step, a new terminal window should be opened to continue the next operations.**
+
+***
