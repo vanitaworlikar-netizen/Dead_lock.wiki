@@ -57,7 +57,8 @@
 ***
 **In this SQL operation, the employee salaries were updated using the UPDATE command, and the changes were permanently saved in the table using the COMMIT statement**
 
-<img width="836" height="425" alt="image" src="https://github.com/user-attachments/assets/64505d88-bc8a-415b-bee6-e87aaaff2f50" />
+<img width="833" height="352" alt="image" src="https://github.com/user-attachments/assets/8282ace9-5d16-4dc8-a23c-bbc3ac57f9da" />
 
-<img width="845" height="352" alt="image" src="https://github.com/user-attachments/assets/44110536-46a9-4af4-a719-ad8828c3bc5f" />
+<img width="826" height="352" alt="image" src="https://github.com/user-attachments/assets/ba3c2301-86ac-4843-a384-ac8a6397923d" />
+
 
