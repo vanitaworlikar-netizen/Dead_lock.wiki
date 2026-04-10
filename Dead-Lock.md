@@ -34,3 +34,8 @@
 **After this step, open a new terminal to continue.**
 
 ***
+**Again, the Oracle environment was set using oraenv and login was done as SYSDBA in SQL*Plus. When trying to connect as user SAGAR, the login failed with ORA-01045 due to missing CREATE SESSION privilege, so the connection was denied, and then re-login was done as SYSDBA to regain administrative access.**
+
+<img width="819" height="456" alt="image" src="https://github.com/user-attachments/assets/6993bd79-6e91-4a79-a1dc-891982bb7f2d" />
+
+***
